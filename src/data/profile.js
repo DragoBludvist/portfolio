@@ -15,7 +15,7 @@ export const profile = {
   summary: 'Cybersecurity engineer focused on SOC detection engineering, AI-augmented alert triage and cloud identity security.',
   // Strip EXIF metadata (GPS, device) before replacing: node scripts/strip-photo-metadata.mjs
   photo: { src: '/profile.jpg', alt: 'Aakash Premnath Subramanyam' },
-  email: 'subramanyam.aa@northeastern.edu',
+  email: 'aakashpremnaths@gmail.com',
   links: {
     site: 'https://aakashpremnathportfolio.vercel.app/',
     linkedin: 'https://www.linkedin.com/in/aakashpremnaths/',

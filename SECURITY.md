@@ -4,7 +4,7 @@ This is a static portfolio site: no backend, no forms and no cookies. The only o
 
 ## Reporting a vulnerability
 
-Email **subramanyam.aa@northeastern.edu** with steps to reproduce. Please don't open a public issue for security reports. I'll reply within a few days.
+Email **aakashpremnaths@gmail.com** with steps to reproduce. Please don't open a public issue for security reports. I'll reply within a few days.
 
 ## What's in place
 

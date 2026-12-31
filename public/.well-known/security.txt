@@ -1,4 +1,4 @@
-Contact: mailto:subramanyam.aa@northeastern.edu
+Contact: mailto:aakashpremnaths@gmail.com
 Expires: 2027-10-15T00:00:00Z
 Preferred-Languages: en
 Canonical: https://aakashpremnathportfolio.vercel.app/.well-known/security.txt
